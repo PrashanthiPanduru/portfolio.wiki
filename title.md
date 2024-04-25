@@ -17,6 +17,11 @@ to make table syntax
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ## Heading 2
+image upload
+
+
+[iris image](https://github.com/PrashanthiPanduru/portfolio/blob/main/download.jpeg)
+
 ### Heading 3
 
 
@@ -24,3 +29,6 @@ create table in GitHub
 
 
 Welcome to the portfolio wiki!
+
+[prashanthisai249@gmail.com](mailto:prashanthisai249@gmail.com)
+
