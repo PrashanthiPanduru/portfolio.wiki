@@ -1,10 +1,10 @@
 To create Headings
 
 
-# Heading 1
+# Heading 1 
 Here is the text information.
 
-to make table syntax
+to make table - syntax
 
 | col1 | col2| col3 |
 --- | --- | ---
@@ -17,18 +17,13 @@ to make table syntax
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 ## Heading 2
+
 image upload
 
-
-[iris image](https://github.com/PrashanthiPanduru/portfolio/blob/main/download.jpeg)
+![iris image](https://github.com/PrashanthiPanduru/portfolio/blob/main/download.jpeg)
 
 ### Heading 3
 
-
-create table in GitHub 
-
-
-Welcome to the portfolio wiki!
-
+to make a link for direct email - 
 [prashanthisai249@gmail.com](mailto:prashanthisai249@gmail.com)
 
